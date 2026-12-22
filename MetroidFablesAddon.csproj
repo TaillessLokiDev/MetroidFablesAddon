@@ -10,6 +10,14 @@
 
 	<!-- References -->
 	<ItemGroup>
+
+	    <Reference Include="Calamity Fables">
+		    <HintPath>lib/CalamityFables.dll</HintPath>
+		</Reference>
+
+		<Reference Include="Metroid Mod">
+		    <HintPath>lib/MetroidMod.dll</HintPath>
+		</Reference>
 		
 	</ItemGroup>
 
